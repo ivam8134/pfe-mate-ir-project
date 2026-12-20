@@ -2,7 +2,7 @@
 
 **Information Retrieval course project, Group 01**
 University Ferhat Abbas Setif 1, Faculty of Sciences, Department of Computer Science (Ing-IA)
-Ahmia Ikram · Sadki Asma · Laib Nour El Houda. Supervised by Prof. Fouzi Harrag.
+Ivam · Ahmia Ikram · Sadki Asma · Laib Nour El Houda. Supervised by Prof. Fouzi Harrag.
 
 PFE MATE turns a research idea into a short report with real sources. A team of agents (Research Scout, Evidence Analyst, Stance Analyst, Critical Reviewer, Report Generator) searches academic papers, extracts evidence sentences, decides whether they support or contradict the idea, reviews the result and writes the report.
 
